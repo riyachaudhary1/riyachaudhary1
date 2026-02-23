@@ -138,10 +138,8 @@ Welcome to my GitHub! I'm a passionate developer who loves building web applicat
 
 ## 🤝 Let's Connect!
 
-- 💼 **LinkedIn:** [linkedin.com/in/riya-chaudhary](https://linkedin.com/in/riya-chaudhary)
 - 📧 **Email:** riasangam0@gmail.com
-- 🌐 **Portfolio:** [your-portfolio-link]
-- 📱 **Internshala:** [Your Internshala Profile]
+- 📱 **Internshala:** Riya Chaudhary
 
 ---
 
